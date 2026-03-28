@@ -80,7 +80,7 @@ export function Contact() {
                 </a>
 
                 <a
-                  href="tel:01923245030"
+                  href="tel:09123245030"
                   className="flex items-center gap-4 group"
                 >
                   <div className="w-12 h-12 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-400 group-hover:bg-cyan-500 group-hover:text-white transition-all duration-300">
@@ -89,13 +89,13 @@ export function Contact() {
                   <div>
                     <p className="text-sm text-slate-400 font-medium">Phone</p>
                     <p className="text-white group-hover:text-cyan-400 transition-colors">
-                      01923245030
+                      09123245030
                     </p>
                   </div>
                 </a>
 
                 <a
-                  href="https://wa.me/2341923245030"
+                  href="https://wa.me/2349123245030"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-4 group"
@@ -106,7 +106,7 @@ export function Contact() {
                   <div>
                     <p className="text-sm text-slate-400 font-medium">WhatsApp</p>
                     <p className="text-white group-hover:text-green-400 transition-colors">
-                      01923245030
+                      09123245030
                     </p>
                   </div>
                 </a>
@@ -132,7 +132,7 @@ export function Contact() {
                 </h4>
                 <div className="flex gap-4">
                   <a
-                    href="https://wa.me/2341923245030"
+                    href="https://wa.me/2349123245030"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-green-600 hover:text-white transition-all duration-300 hover:-translate-y-1"
